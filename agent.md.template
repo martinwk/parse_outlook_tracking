@@ -1,0 +1,137 @@
+# [Project Name]
+> **Maintenance:** Keep this file and `README.md` up to date. When design choices, architecture, data flow, models, features, or the current state of the project change, update the relevant sections in both files before ending the session.
+>
+> **Agent note:** Ensure `agent.md` and `README.md` are kept in sync; mirror any documentation changes to both files before finishing work.
+>
+> **Note:** This template should stay in sync with `agent.md` in the TimeTracker project. When the template's structure, sections, or guidelines change, update both files accordingly.
+
+## What this is
+
+[Project description: What does the project do? Who is it for? What problem does it solve?]
+
+**Language:** [Default language for UI text and labels]
+**Timezone:** [Project timezone]
+**Locale:** [Default locale]
+
+---
+
+## Architecture
+
+[High-level architecture overview. Technology stack. Folder structure if applicable.]
+
+```text
+[Project structure diagram or tree]
+```
+
+---
+
+## Data flow
+
+[Key data transformations and system flow. How does data move through the system?]
+
+```text
+[Data flow diagram or description]
+```
+
+---
+
+## Core models
+
+[Database schema or core data structures.]
+
+| Model | Purpose |
+| --- | --- |
+| | |
+
+---
+
+## Design decisions
+
+[Document key architectural decisions, trade-offs, and rationale. Include:]
+- [Decision 1]
+- [Decision 2]
+
+---
+
+## Current state
+
+[What is complete? What is in progress? What is planned?]
+
+**API contract (if applicable):**
+
+- `GET /api/...` — [description]
+- `POST /api/...` — [description]
+
+**Test coverage:** [Number/status of tests]
+
+Key TODO:
+
+- [Feature/fix 1]
+- [Feature/fix 2]
+
+---
+
+## Development guidelines
+
+**Test-driven development:** All new functionality must be developed test-first (TDD) unless explicitly told otherwise. Write a failing test, make it pass, then refactor.
+
+**Commit messages:** Always write in English.
+
+**Pre-commit quality check:** Before every commit, analyse all changes since the previous commit (`git diff HEAD`) and perform two assessments:
+
+1. **Code quality** — review each changed function/method/module on:
+   - *Readability:* are names, structure and logic immediately understandable without extra explanation?
+   - *Simplicity:* is there unnecessary complexity, duplication or over-engineering?
+   - *Robustness:* are error cases, edge cases and invalid input handled correctly?
+   - *Consistency:* does the code match the style and conventions of the rest of the codebase?
+
+   Per finding: file + line number, what the problem is, and a concrete improvement proposal.
+
+2. **Test coverage** — for each changed function/method, verify that a corresponding test exists that:
+   - verifies the expected happy-path behaviour
+   - covers at least one relevant edge case or error path
+   - is descriptive enough to serve as documentation (clear test name, arrange/act/assert structure)
+
+   Per missing or insufficient test: what should be tested and why.
+
+Conclude with a summary: how many changes are qualitatively sound, how many need attention, and what is the most important action to pick up now.
+
+**If any findings are reported (missing tests or quality issues): do not commit. Present the findings and explicitly ask what to do with each issue before proceeding.**
+
+**Commit approval required:** After the quality check, always present the findings to the user and explicitly ask for approval before executing the commit. Never commit autonomously, even when all findings are sound.
+
+**Linter and IDE warnings:** When the IDE reports warnings on files touched by a change, address them in the same commit if they are relevant to the changed code. Do not dismiss them as "pre-existing" without fixing them.
+
+## Terminal
+
+[Specify preferred shell: bash, PowerShell, etc.]
+
+## Running the project
+
+[Instructions for starting the project in development mode.]
+
+**[Component 1]:**
+
+```bash
+[commands]
+```
+
+**[Component 2]:**
+
+```bash
+[commands]
+```
+
+**Tests:**
+
+```bash
+[test command]
+```
+
+[Test file structure and locations.]
+
+---
+
+## Key files
+
+- [path/file.ext](path/file.ext) — [description]

@@ -1,0 +1,18 @@
+[project]
+name = "parse-outlook-tracking"
+version = "0.1.0"
+description = "Interactive viewer for Outlook attendance export reports."
+requires-python = ">=3.10"
+
+dependencies = [
+	"pandas>=2.0",
+	"plotly>=5.0",
+	"pytest>=9.0.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
